@@ -1,0 +1,8 @@
+target/
+.idea/
+.mvn/
+*.md
+*.cmd
+.git/
+.gitignore
+.gitattributes
